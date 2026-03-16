@@ -1,0 +1,23 @@
+body{
+    background-color:rgb(255, 255, 255);
+    font-style: italic;
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-bottom: 25px;
+}   
+
+h1{
+    font-size:large;
+    color: rgb(0, 0, 0);
+        
+}
+
+    table{
+        border-style: double;
+    }
+
+    th,td{
+        border-style: double;
+
+    }
